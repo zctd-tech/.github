@@ -14,7 +14,7 @@
   <a href="https://zctd.tech/">智策跳动官网 · zctd.tech</a>
 </p>
 
-## 置顶项目 · Featured projects
+## 商业项目 · Featured projects
 
 ### <img src="./assets/tokotoko.svg" alt="" width="28" height="28" /> [Tokotoko](https://tktk.zctd.tech/)
 
