@@ -7,8 +7,7 @@
 </p>
 
 <p align="center">
-  我们为 Mac 打造小而精的原生工具。<br />
-  We craft small, native apps for the Mac.
+  静于克制，动于灵光。
 </p>
 
 <p align="center">
